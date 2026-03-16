@@ -1,0 +1,76 @@
+# ============================================================
+# Android / Gradle build outputs
+# ============================================================
+*.apk
+*.ap_
+*.aab
+*.aar
+*.dex
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+app/build/
+
+# Gradle caches (project-local, never commit)
+.gradle/
+
+# Local configuration — contains machine-specific SDK path, never commit
+local.properties
+
+# Proguard
+proguard/
+
+# Log files
+*.log
+
+# Android Studio captures
+captures/
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# Google Services config (contains API keys — commit intentionally if not using secrets management)
+# google-services.json
+
+# Keystore / signing files — DO NOT commit private keys
+*.jks
+*.keystore
+
+# Kotlin incremental compilation metadata
+*.kotlin_module
+
+# Java heap dumps
+*.hprof
+
+# ============================================================
+# IntelliJ / Android Studio — workspace & local state
+# ============================================================
+*.iml
+
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+.idea/aws.xml
+.idea/feature-usage-database.xml
+.idea/caches/
+.idea/asDefaultLiveTemplates.xml
+.idea/asLocalChanges.xml
+.idea/deploymentTargetDropDown.xml
+.idea/deploymentTargetSelector.xml
+.idea/navEditor.xml
+.idea/libraries
+.idea/.name
+.idea/migrations.xml
+
+# ============================================================
+# macOS
+# ============================================================
+.DS_Store
+**/.DS_Store
